@@ -1,1 +1,1 @@
-This is another page.
+This is another page. Maybe you want to go back to [the homepage](Home)?
